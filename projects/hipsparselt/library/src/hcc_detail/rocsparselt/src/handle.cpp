@@ -126,6 +126,8 @@ void _rocsparselt_handle::init()
     has_fp8_fnuz = gpu_arch_match(rocsparselt_internal_get_arch_name(properties), "942");
 #endif
 
+    metadatalayout_unroll_major = gpu_arch_match(rocsparselt_internal_get_arch_name(properties), "942|950");
+
     is_init = IMPL_MAGIC;
     ownership = (uintptr_t)(&ownership); // self-referential: marks this as original
 }

@@ -430,6 +430,8 @@ template <typename Ti,
           hipsparselt_batch_type btype = hipsparselt_batch_type::none>
 void testing_compress(const Arguments& arg)
 {
+    bool metadatalayout_unroll_major = false;
+
     hipsparseOperation_t transA = char_to_hipsparselt_operation(arg.transA);
     hipsparseOperation_t transB = char_to_hipsparselt_operation(arg.transB);
 
@@ -791,8 +793,8 @@ void testing_compress(const Arguments& arg)
             m_row      = M;
             m_col      = K / 8;
             m_ld       = orderA == HIPSPARSE_ORDER_COL ? m_row : m_col; //M;
-            m_stride_1 = m_col; //K / 8;
-            m_stride_2 = 1;
+            m_stride_1 = metadatalayout_unroll_major ? m_col : 1; //K / 8;
+            m_stride_2 = metadatalayout_unroll_major ? 1 : m_row;
             m_stride_r = m_row * m_col;
             m_stride   = stride_a == 0 ? 0 : m_stride_r;
         }
@@ -819,8 +821,8 @@ void testing_compress(const Arguments& arg)
             m_row      = K / 8;
             m_col      = N;
             m_ld       = orderB == HIPSPARSE_ORDER_COL ? m_row : m_col; //K / 8;
-            m_stride_1 = 1;
-            m_stride_2 = m_row;
+            m_stride_1 = metadatalayout_unroll_major ? 1 : m_col;
+            m_stride_2 = metadatalayout_unroll_major ? m_row : 1;
             m_stride_r = m_row * m_col;
             m_stride   = stride_b == 0 ? 0 : m_stride_r;
         }

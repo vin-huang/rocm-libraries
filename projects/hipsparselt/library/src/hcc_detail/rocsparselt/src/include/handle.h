@@ -65,6 +65,7 @@ struct _rocsparselt_handle
 
     bool has_fp8_ocp  = false;
     bool has_fp8_fnuz = false;
+    bool metadatalayout_unroll_major = false;
 
     // pointer mode ; default mode is host
     rocsparselt_pointer_mode pointer_mode = rocsparselt_pointer_mode_host;
