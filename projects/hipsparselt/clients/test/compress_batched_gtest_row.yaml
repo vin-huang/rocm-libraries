@@ -15,7 +15,8 @@ Tests:
 - name: compress_batched_algorithm_real_coverage
   category: pre_checkin
   function:
-    - compress_batched: *real_precisions_2b
+    compress_batched: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *batched_algorithm_coverage_matrix_size_range
   transA_transB: *transA_transB_range
   alpha_beta: *alpha_beta_range
@@ -29,7 +30,8 @@ Tests:
 - name: compress_batched_small
   category: quick
   function:
-    - compress_batched: *real_precisions_2b
+    compress_batched: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *batched_small_matrix_size_range
   alpha_beta: *alpha_beta_range
   transA_transB: *transA_transB_range
@@ -43,7 +45,8 @@ Tests:
 - name: compress_batched_medium
   category: pre_checkin
   function:
-    - compress_batched: *real_precisions_2b
+    compress_batched: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *batched_medium_matrix_size_range
   transA_transB: *transA_transB_range
   alpha_beta: *alpha_beta_range
@@ -57,7 +60,8 @@ Tests:
 - name: compress_batched_large
   category: pre_checkin
   function:
-    - compress_batched: *real_precisions_2b
+    compress_batched: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *batched_large_matrix_size_range
   transA_transB: *transA_transB_range
   alpha_beta: *alpha_beta_range
@@ -71,7 +75,8 @@ Tests:
 - name: compress_batched_deepbench
   category: nightly
   function:
-    - compress_batched: *real_precisions_2b
+    compress_batched: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *batched_deepbench_vec
   alpha: 1.0
   beta: 0.0
@@ -87,7 +92,8 @@ Tests:
 - name: compress_batched_conv_resnet50_bwddata
   category: nightly
   function:
-    - compress_batched: *real_precisions_2b
+    compress_batched: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *batched_conv_resnet50_bwddata
   alpha: 1.0
   beta: 0.0
@@ -103,7 +109,8 @@ Tests:
 - name: compress_batched_conv_inception4_bwddata
   category: nightly
   function:
-    - compress_batched: *real_precisions_2b
+    compress_batched: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *batched_conv_inception4_bwddata
   alpha: 1.0
   beta: 0.0
@@ -119,7 +126,8 @@ Tests:
 - name: compress_batched_conv_ctest_fwd
   category: nightly
   function:
-    - compress_batched: *real_precisions_2b
+    compress_batched: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *batched_conv_ctest_fwd
   alpha: 1.0
   beta: 0.0

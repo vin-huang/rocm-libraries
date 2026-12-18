@@ -362,7 +362,7 @@ namespace
         tensileProblem.setCEqualsD(prob.C == prob.D);
 
         // Workaround: metadata layout
-        tensileProblem.setSparse(prob.sparseA ? 1 : 2, 0);
+        tensileProblem.setSparse(prob.sparseA ? 1 : 2, prob.metadatalayout_unroll_major ? 0 : 1);
 
         // set Actvation
         tensileProblem.setActivationType(TensileLite::ActivationType::All);

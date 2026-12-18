@@ -16,6 +16,7 @@ Tests:
   category: quick
   function:
     compress_strided_batched: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *strided_batched_small_matrix_size_range
   alpha_beta: *alpha_beta_range
   transA_transB: *transA_transB_range
@@ -26,6 +27,7 @@ Tests:
   category: quick
   function:
     compress_strided_batched: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *strided_batched_small_matrix_size_stride_a_range
   transA: N
   transB: N
@@ -36,6 +38,7 @@ Tests:
   category: pre_checkin
   function:
     compress_strided_batched: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *strided_batched_medium_matrix_size_range
   transA_transB: *transA_transB_range
   alpha_beta: *alpha_beta_range
@@ -47,6 +50,7 @@ Tests:
   category: pre_checkin
   function:
     compress_strided_batched: *hpa_half_precision
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *strided_batched_medium_matrix_size_range
   transA_transB: *transA_transB_range
   alpha: 1
@@ -59,6 +63,7 @@ Tests:
   category: nightly
   function:
     compress_strided_batched: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *strided_batched_medium_matrix_size_stride_a_range
   transA: N
   transB: N
@@ -69,6 +74,7 @@ Tests:
   category: nightly
   function:
     compress_strided_batched: *hpa_half_precision
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *strided_batched_medium_matrix_size_stride_a_range
   alpha: 1
   beta: 0
@@ -82,6 +88,7 @@ Tests:
   category: pre_checkin
   function:
     compress_strided_batched: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *strided_batched_large_matrix_size_range
   transA_transB: *transA_transB_range
   alpha_beta: *alpha_beta_range
@@ -92,6 +99,7 @@ Tests:
   category: pre_checkin
   function:
     compress_strided_batched: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *strided_batched_large_matrix_size_stride_a_range
   transA: N
   transB: N
@@ -102,6 +110,7 @@ Tests:
   category: nightly
   function:
     compress_strided_batched: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *strided_batched_deepbench_vec
   alpha: 1.0
   beta: 0.0
@@ -114,6 +123,7 @@ Tests:
   category: nightly
   function:
     compress_strided_batched: *hpa_half_precision
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *strided_batched_deepbench_vec
   alpha: 1.0
   beta: 0.0
@@ -127,6 +137,7 @@ Tests:
   category: nightly
   function:
     compress_strided_batched: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *strided_batched_conv_resnet50_bwddata
   alpha: 1.0
   beta: 0.0
@@ -139,6 +150,7 @@ Tests:
   category: nightly
   function:
     compress_strided_batched: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *strided_batched_conv_inception4_bwddata
   alpha: 1.0
   beta: 0.0
@@ -151,6 +163,7 @@ Tests:
   category: nightly
   function:
     compress_strided_batched: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *strided_batched_conv_ctest_fwd
   alpha: 1.0
   beta: 0.0
@@ -164,6 +177,7 @@ Tests:
   transA_transB: *transA_transB_range
   function:
     compress_strided_batched: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size:
     - { M: 8, N: 8, K: 16 }
     - { M: 8, N: 8, K: 32 }

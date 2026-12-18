@@ -146,6 +146,7 @@ struct Arguments
 
     bool inEqualOut;
     int logging;
+    int metadatalayout;
     /*************************************************************************
      *                     End Of Arguments                                  *
      *************************************************************************/
@@ -221,7 +222,8 @@ struct Arguments
     OPER(orderC) SEP                 \
     OPER(orderD) SEP                 \
     OPER(inEqualOut) SEP             \
-    OPER(logging) SEP
+    OPER(logging) SEP                \
+    OPER(metadatalayout) SEP
     // clang-format on
 
     // Validate input format.

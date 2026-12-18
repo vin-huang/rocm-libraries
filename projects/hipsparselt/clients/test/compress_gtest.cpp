@@ -113,6 +113,8 @@ namespace
             {
                 name << '_' << (arg.sparse_b ? "SB" : "SA");
 
+                name << "_ML" << arg.metadatalayout;
+
                 name << '_' << (char)std::toupper(arg.transA) << (char)std::toupper(arg.transB);
 
                 name << '_' << arg.M << '_' << arg.N << '_' << arg.K << '_'

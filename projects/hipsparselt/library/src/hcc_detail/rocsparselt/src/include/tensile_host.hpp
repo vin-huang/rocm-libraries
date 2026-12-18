@@ -120,7 +120,7 @@ struct RocsparseltContractionProblem
 
     hipStream_t* streams;
     int32_t      numStreams;
-
+    bool         metadatalayout_unroll_major;
     // gemm
     // gemm_strided_batched
     RocsparseltContractionProblem(const _rocsparselt_handle*  handle,
@@ -219,6 +219,7 @@ struct RocsparseltContractionProblem
         , workspaceSize(workspaceSize)
         , streams(streams)
         , numStreams(numStreams)
+        , metadatalayout_unroll_major(handle->metadatalayout_unroll_major)
     {
     }
 
@@ -325,6 +326,7 @@ struct RocsparseltContractionProblem
         , workspaceSize(workspaceSize)
         , streams(streams)
         , numStreams(numStreams)
+        , metadatalayout_unroll_major(handle->metadatalayout_unroll_major)
     {
     }
 
@@ -432,6 +434,7 @@ struct RocsparseltContractionProblem
         , workspaceSize(workspaceSize)
         , streams(streams)
         , numStreams(numStreams)
+        , metadatalayout_unroll_major(handle->metadatalayout_unroll_major)
     {
     }
 

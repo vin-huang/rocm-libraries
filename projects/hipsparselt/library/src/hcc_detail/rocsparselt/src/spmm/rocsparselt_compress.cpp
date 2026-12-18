@@ -573,8 +573,7 @@ rocsparselt_status rocsparselt_smfmac_compress(const rocsparselt_handle*      ha
                                                   : _plan->matmul_descr->matrix_B;
     auto                    ld              = _sparseMatDescr->ld;
     int64_t                 m, n, stride0, stride1, c_stride0, c_stride1;
-    auto                    m_stride0 = _sparseMatDescr->c_k / 4;
-    auto                    m_stride1 = 1;
+
     get_compress_matrix_size(_plan->matmul_descr->is_sparse_a,
                              op,
                              _sparseMatDescr,
@@ -585,6 +584,8 @@ rocsparselt_status rocsparselt_smfmac_compress(const rocsparselt_handle*      ha
                              c_stride0,
                              c_stride1);
 
+    auto                    m_stride0 = _handle->metadatalayout_unroll_major ? _sparseMatDescr->c_k / 4 : 1;
+    auto                    m_stride1 = _handle->metadatalayout_unroll_major ? 1 : m;
     return rocsparselt_smfmac_compress_impl(_handle,
                                             _sparseMatDescr,
                                             m,
@@ -690,10 +691,12 @@ rocsparselt_status rocsparselt_smfmac_compress2(const rocsparselt_handle*    han
 
     auto    ld = _sparseMatDescr->ld;
     int64_t m, n, stride0, stride1, c_stride0, c_stride1;
-    auto    m_stride0 = _sparseMatDescr->c_k / 4;
-    auto    m_stride1 = 1;
+
     get_compress_matrix_size(
         isSparseA, op, _sparseMatDescr, m, n, stride0, stride1, c_stride0, c_stride1);
+
+    auto    m_stride0 = _handle->metadatalayout_unroll_major ? _sparseMatDescr->c_k / 4 : 1;
+    auto    m_stride1 = _handle->metadatalayout_unroll_major ? 1 : m;
 
     return rocsparselt_smfmac_compress_impl(_handle,
                                             _sparseMatDescr,

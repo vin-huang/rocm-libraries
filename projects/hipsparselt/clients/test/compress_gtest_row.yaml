@@ -18,6 +18,7 @@ Tests:
   category: quick
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *small_matrix_size_range
   transA_transB: *transA_transB_range
   alpha_beta: *alpha_beta_range
@@ -31,6 +32,7 @@ Tests:
   category: pre_checkin
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *medium_matrix_size_range
   transA_transB: *transA_transB_range
   alpha_beta: *alpha_beta_range
@@ -44,6 +46,7 @@ Tests:
   category: pre_checkin
   function:
     compress: *hpa_half_precision
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *medium_matrix_size_range
   transA_transB: *transA_transB_range
   alpha: 1
@@ -59,6 +62,7 @@ Tests:
   category: HMM
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *medium_matrix_size_range
   transA: [ N ]
   transB: [ N ]
@@ -75,6 +79,7 @@ Tests:
   category: pre_checkin
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *chunk_matrix_size_range
   transA_transB: *transA_transB_range
   alpha: 2
@@ -91,6 +96,7 @@ Tests:
   category: nightly
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *deepbench_sizes
   alpha_beta: *alpha_beta_range
   sparse_b: [ true, false]
@@ -104,6 +110,7 @@ Tests:
   category: nightly
   function:
     compress: *hpa_half_precision
+  metadatalayout_config: *metadatalayout_configs
   matrix_size: *deepbench_sizes
   alpha: 1
   beta: 0
@@ -120,6 +127,7 @@ Tests:
   category: nightly
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   transA: N
   transB: N
   matrix_size: *resnet50_fwd_sizes
@@ -135,6 +143,7 @@ Tests:
   category: nightly
   function:
     compress: *hpa_half_precision
+  metadatalayout_config: *metadatalayout_configs
   transA: N
   transB: N
   matrix_size: *resnet50_fwd_sizes
@@ -151,6 +160,7 @@ Tests:
   category: nightly
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   transA: T
   transB: N
   matrix_size: *resnet50_bwdwrw_sizes
@@ -166,6 +176,7 @@ Tests:
   category: nightly
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   transA: N
   transB: T
   matrix_size: *resnet50_bwddata_sizes
@@ -181,6 +192,7 @@ Tests:
   category: nightly
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   transA: N
   transB: N
   matrix_size: *inception4_fwd_sizes
@@ -196,6 +208,7 @@ Tests:
   category: nightly
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   transA: T
   transB: N
   matrix_size: *inception4_bwdwrw_sizes
@@ -211,6 +224,7 @@ Tests:
   category: nightly
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   transA: N
   transB: T
   matrix_size: *inception4_bwddata_sizes
@@ -226,6 +240,7 @@ Tests:
   category: nightly
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   transA: T
   transB: N
   alpha: 1
@@ -241,6 +256,7 @@ Tests:
   category: nightly
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   transA: N
   transB: N
   alpha: 1
@@ -256,6 +272,7 @@ Tests:
   category: quick
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   M: 8
   N: 8
   K: 8
@@ -271,6 +288,7 @@ Tests:
   category: pre_checkin
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   M: 16
   N: 16
   K: 16
@@ -286,6 +304,7 @@ Tests:
   category: pre_checkin
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   M: 24
   N: 24
   K: 24
@@ -301,6 +320,7 @@ Tests:
   category: nightly
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   M: [8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128]
   N: 32
   K: 32
@@ -316,6 +336,7 @@ Tests:
   category: nightly
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   M: 48
   N: [8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128]
   K: 48
@@ -331,6 +352,7 @@ Tests:
   category: nightly
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   M: 64
   N: 64
   K: [16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128]
@@ -346,6 +368,7 @@ Tests:
   category: quick
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   M: 64
   N: 8
   K: 8
@@ -361,6 +384,7 @@ Tests:
   category: quick
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   M: 8
   N: 8
   K: 64
@@ -377,6 +401,7 @@ Tests:
   category: pre_checkin
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   M: 96
   N: 96
   K: 96
@@ -392,6 +417,7 @@ Tests:
   category: pre_checkin
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   M: 128
   N: 128
   K: 128
@@ -407,6 +433,7 @@ Tests:
   category: pre_checkin
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   M: 256
   N: 256
   K: 256
@@ -422,6 +449,7 @@ Tests:
   category: pre_checkin
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   M: 256
   N: 8
   K: 16
@@ -438,6 +466,7 @@ Tests:
   category: pre_checkin
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   M: 16
   N: 256
   K: 8
@@ -454,6 +483,7 @@ Tests:
   category: pre_checkin
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   M: 8
   N: 16
   K: 256
@@ -469,6 +499,7 @@ Tests:
   category: pre_checkin
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   M: 512
   N: 512
   K: 512
@@ -484,6 +515,7 @@ Tests:
   category: nightly
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   M: 1024
   N: 1024
   K: 1024
@@ -499,6 +531,7 @@ Tests:
   category: pre_checkin
   function:
     compress: *hpa_bf16_precision
+  metadatalayout_config: *metadatalayout_configs
   transA: T
   transB: N
   alpha: 1
@@ -522,6 +555,7 @@ Tests:
   transB: N
   function:
     compress: *real_precisions_2b
+  metadatalayout_config: *metadatalayout_configs
   matrix_size:
     - { M:  512, N:  512, K:  512 }
     - { M: 960,  N: 1024, K: 1024 }
